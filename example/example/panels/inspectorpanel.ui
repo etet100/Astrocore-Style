@@ -1,0 +1,778 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>InspectorPanel</class>
+ <widget class="QWidget" name="InspectorPanel">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>340</width>
+    <height>820</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Inspector</string>
+  </property>
+  <layout class="QVBoxLayout" name="rootLayout">
+   <property name="spacing">
+    <number>4</number>
+   </property>
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <item>
+    <widget class="QTabWidget" name="inspectorTabs">
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Preferred" vsizetype="Expanding">
+       <horstretch>0</horstretch>
+       <verstretch>1</verstretch>
+      </sizepolicy>
+     </property>
+     <property name="currentIndex">
+      <number>0</number>
+     </property>
+     <widget class="QWidget" name="tabProperties">
+      <attribute name="title">
+       <string>Properties</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="propertiesLayout">
+       <property name="spacing">
+        <number>4</number>
+       </property>
+       <property name="leftMargin">
+        <number>4</number>
+       </property>
+       <property name="topMargin">
+        <number>4</number>
+       </property>
+       <property name="rightMargin">
+        <number>4</number>
+       </property>
+       <property name="bottomMargin">
+        <number>4</number>
+       </property>
+       <item>
+        <widget class="QLineEdit" name="filterEdit">
+         <property name="placeholderText">
+          <string>Filter</string>
+         </property>
+         <property name="clearButtonEnabled">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QTreeWidget" name="propertyTree">
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+         <property name="rootIsDecorated">
+          <bool>true</bool>
+         </property>
+         <attribute name="headerDefaultSectionSize">
+          <number>130</number>
+         </attribute>
+         <column>
+          <property name="text">
+           <string>Property</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Value</string>
+          </property>
+         </column>
+         <item>
+          <property name="text">
+           <string notr="true">objectName</string>
+          </property>
+          <property name="text">
+           <string notr="true">tableWidget</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">enabled</string>
+          </property>
+          <property name="text">
+           <string/>
+          </property>
+          <property name="checkState">
+           <enum>Checked</enum>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">geometry</string>
+          </property>
+          <property name="text">
+           <string notr="true">[(10, 10), 641 x 192]</string>
+          </property>
+          <item>
+           <property name="text">
+            <string notr="true">X</string>
+           </property>
+           <property name="text">
+            <string notr="true">10</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string notr="true">Y</string>
+           </property>
+           <property name="text">
+            <string notr="true">10</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string notr="true">Width</string>
+           </property>
+           <property name="text">
+            <string notr="true">641</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string notr="true">Height</string>
+           </property>
+           <property name="text">
+            <string notr="true">192</string>
+           </property>
+          </item>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">sizePolicy</string>
+          </property>
+          <property name="text">
+           <string notr="true">[Preferred, Preferred]</string>
+          </property>
+          <item>
+           <property name="text">
+            <string notr="true">Horizontal Stretch</string>
+           </property>
+           <property name="text">
+            <string notr="true">0</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string notr="true">Vertical Stretch</string>
+           </property>
+           <property name="text">
+            <string notr="true">0</string>
+           </property>
+          </item>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">minimumSize</string>
+          </property>
+          <property name="text">
+           <string notr="true">0 x 0</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">maximumSize</string>
+          </property>
+          <property name="text">
+           <string notr="true">16777215 x 16777215</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">font</string>
+          </property>
+          <property name="text">
+           <string notr="true">Segoe UI, 9</string>
+          </property>
+          <item>
+           <property name="text">
+            <string notr="true">Family</string>
+           </property>
+           <property name="text">
+            <string notr="true">Segoe UI</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string notr="true">Point Size</string>
+           </property>
+           <property name="text">
+            <string notr="true">9</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string notr="true">Bold</string>
+           </property>
+           <property name="text">
+            <string/>
+           </property>
+           <property name="checkState">
+            <enum>Unchecked</enum>
+           </property>
+          </item>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">toolTip</string>
+          </property>
+          <property name="text">
+           <string>Data table</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">styleSheet</string>
+          </property>
+          <property name="text">
+           <string/>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">frameShape</string>
+          </property>
+          <property name="text">
+           <string notr="true">StyledPanel</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">frameShadow</string>
+          </property>
+          <property name="text">
+           <string notr="true">Sunken</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">lineWidth</string>
+          </property>
+          <property name="text">
+           <string notr="true">1</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">midLineWidth</string>
+          </property>
+          <property name="text">
+           <string notr="true">0</string>
+          </property>
+         </item>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="tabConnections">
+      <attribute name="title">
+       <string>Signals &amp;&amp; Slots</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="connectionsLayout">
+       <property name="spacing">
+        <number>4</number>
+       </property>
+       <property name="leftMargin">
+        <number>4</number>
+       </property>
+       <property name="topMargin">
+        <number>4</number>
+       </property>
+       <property name="rightMargin">
+        <number>4</number>
+       </property>
+       <property name="bottomMargin">
+        <number>4</number>
+       </property>
+       <item>
+        <widget class="QTreeWidget" name="connectionTree">
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+         <property name="rootIsDecorated">
+          <bool>false</bool>
+         </property>
+         <attribute name="headerDefaultSectionSize">
+          <number>150</number>
+         </attribute>
+         <column>
+          <property name="text">
+           <string>Signal</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Slot</string>
+          </property>
+         </column>
+         <item>
+          <property name="text">
+           <string notr="true">cellClicked(int,int)</string>
+          </property>
+          <property name="text">
+           <string notr="true">on_tableWidget_cellClicked()</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">itemSelectionChanged()</string>
+          </property>
+          <property name="text">
+           <string notr="true">updateInspector()</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">customContextMenuRequested(QPoint)</string>
+          </property>
+          <property name="text">
+           <string notr="true">showContextMenu(QPoint)</string>
+          </property>
+         </item>
+        </widget>
+       </item>
+       <item>
+        <layout class="QHBoxLayout" name="connectionButtonsLayout">
+         <item>
+          <widget class="QPushButton" name="addConnectionButton">
+           <property name="text">
+            <string>Add</string>
+           </property>
+           <property name="icon">
+            <iconset resource="../icons.qrc">
+             <normaloff>:/icons/plus.svg</normaloff>:/icons/plus.svg</iconset>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="removeConnectionButton">
+           <property name="text">
+            <string>Remove</string>
+           </property>
+           <property name="icon">
+            <iconset resource="../icons.qrc">
+             <normaloff>:/icons/close.svg</normaloff>:/icons/close.svg</iconset>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="connectionButtonsSpacer">
+           <property name="orientation">
+            <enum>Qt::Horizontal</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>20</width>
+             <height>20</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="previewLabel">
+     <property name="text">
+      <string>Preview</string>
+     </property>
+     <property name="font">
+      <font>
+       <bold>true</bold>
+      </font>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QScrollArea" name="previewArea">
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Preferred" vsizetype="Expanding">
+       <horstretch>0</horstretch>
+       <verstretch>2</verstretch>
+      </sizepolicy>
+     </property>
+     <property name="widgetResizable">
+      <bool>true</bool>
+     </property>
+     <widget class="QWidget" name="previewContents">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>320</width>
+        <height>760</height>
+       </rect>
+      </property>
+      <layout class="QGridLayout" name="previewLayout">
+       <item row="0" column="0">
+        <widget class="QPushButton" name="pushButton">
+         <property name="text">
+          <string>Push Button</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QToolButton" name="toolButton">
+         <property name="text">
+          <string>Tool Button</string>
+         </property>
+         <property name="icon">
+          <iconset resource="../icons.qrc">
+           <normaloff>:/icons/hammer.svg</normaloff>:/icons/hammer.svg</iconset>
+         </property>
+         <property name="toolButtonStyle">
+          <enum>Qt::ToolButtonTextBesideIcon</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0">
+        <widget class="QPushButton" name="defaultButton">
+         <property name="text">
+          <string>Default</string>
+         </property>
+         <property name="default">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QPushButton" name="menuButton">
+         <property name="text">
+          <string>With Menu</string>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="0">
+        <widget class="QPushButton" name="checkedButton">
+         <property name="text">
+          <string>Checked</string>
+         </property>
+         <property name="checkable">
+          <bool>true</bool>
+         </property>
+         <property name="checked">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item row="2" column="1">
+        <widget class="QPushButton" name="disabledButton">
+         <property name="text">
+          <string>Disabled</string>
+         </property>
+         <property name="enabled">
+          <bool>false</bool>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="0">
+        <widget class="QCheckBox" name="checkBox">
+         <property name="text">
+          <string>CheckBox</string>
+         </property>
+         <property name="checked">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item row="3" column="1">
+        <widget class="QRadioButton" name="radioButton">
+         <property name="text">
+          <string>Radio Button</string>
+         </property>
+         <property name="checked">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="0">
+        <widget class="QCheckBox" name="triStateCheckBox">
+         <property name="text">
+          <string>Partially</string>
+         </property>
+         <property name="tristate">
+          <bool>true</bool>
+         </property>
+         <property name="checkState">
+          <enum>Qt::PartiallyChecked</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="4" column="1">
+        <widget class="QRadioButton" name="disabledRadio">
+         <property name="text">
+          <string>Disabled</string>
+         </property>
+         <property name="enabled">
+          <bool>false</bool>
+         </property>
+        </widget>
+       </item>
+       <item row="5" column="0">
+        <widget class="QComboBox" name="comboBox">
+         <item>
+          <property name="text">
+           <string>ComboBox</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Second entry</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Third entry</string>
+          </property>
+         </item>
+        </widget>
+       </item>
+       <item row="5" column="1">
+        <widget class="QSpinBox" name="spinBox">
+         <property name="suffix">
+          <string notr="true"> px</string>
+         </property>
+         <property name="maximum">
+          <number>999</number>
+         </property>
+         <property name="value">
+          <number>42</number>
+         </property>
+        </widget>
+       </item>
+       <item row="6" column="0">
+        <widget class="QComboBox" name="editableCombo">
+         <property name="editable">
+          <bool>true</bool>
+         </property>
+         <item>
+          <property name="text">
+           <string>Editable</string>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Another value</string>
+          </property>
+         </item>
+        </widget>
+       </item>
+       <item row="6" column="1">
+        <widget class="QDoubleSpinBox" name="doubleSpinBox">
+         <property name="suffix">
+          <string notr="true"> mm</string>
+         </property>
+         <property name="decimals">
+          <number>3</number>
+         </property>
+         <property name="maximum">
+          <double>500.000000000000000</double>
+         </property>
+         <property name="value">
+          <double>12.500000000000000</double>
+         </property>
+        </widget>
+       </item>
+       <item row="7" column="0">
+        <widget class="QDateEdit" name="dateEdit">
+         <property name="calendarPopup">
+          <bool>true</bool>
+         </property>
+         <property name="date">
+          <date>
+           <year>2024</year>
+           <month>5</month>
+           <day>20</day>
+          </date>
+         </property>
+        </widget>
+       </item>
+       <item row="7" column="1">
+        <widget class="QTimeEdit" name="timeEdit">
+         <property name="time">
+          <time>
+           <hour>10</hour>
+           <minute>15</minute>
+           <second>0</second>
+          </time>
+         </property>
+        </widget>
+       </item>
+       <item row="8" column="0" colspan="2">
+        <widget class="QFontComboBox" name="fontCombo"/>
+       </item>
+       <item row="9" column="0" colspan="2">
+        <widget class="QKeySequenceEdit" name="shortcutEdit"/>
+       </item>
+       <item row="10" column="0" colspan="2">
+        <widget class="QSlider" name="horizontalSlider">
+         <property name="value">
+          <number>65</number>
+         </property>
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+         <property name="tickPosition">
+          <enum>QSlider::TicksBelow</enum>
+         </property>
+         <property name="tickInterval">
+          <number>10</number>
+         </property>
+        </widget>
+       </item>
+       <item row="11" column="0" colspan="2">
+        <widget class="QProgressBar" name="progressBar">
+         <property name="value">
+          <number>65</number>
+         </property>
+        </widget>
+       </item>
+       <item row="12" column="0" colspan="2">
+        <widget class="QProgressBar" name="busyBar">
+         <property name="maximum">
+          <number>0</number>
+         </property>
+         <property name="value">
+          <number>-1</number>
+         </property>
+         <property name="textVisible">
+          <bool>false</bool>
+         </property>
+        </widget>
+       </item>
+       <item row="13" column="0" colspan="2">
+        <widget class="QScrollBar" name="scrollBar">
+         <property name="value">
+          <number>30</number>
+         </property>
+         <property name="orientation">
+          <enum>Qt::Horizontal</enum>
+         </property>
+        </widget>
+       </item>
+       <item row="14" column="0">
+        <widget class="QDial" name="dial">
+         <property name="value">
+          <number>35</number>
+         </property>
+         <property name="notchesVisible">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item row="14" column="1">
+        <widget class="QLCDNumber" name="lcdNumber">
+         <property name="digitCount">
+          <number>5</number>
+         </property>
+         <property name="segmentStyle">
+          <enum>QLCDNumber::Flat</enum>
+         </property>
+         <property name="value" stdset="0">
+          <double>115.200000000000003</double>
+         </property>
+        </widget>
+       </item>
+       <item row="15" column="0" colspan="2">
+        <widget class="QGroupBox" name="optionalGroup">
+         <property name="title">
+          <string>Checkable group</string>
+         </property>
+         <property name="checkable">
+          <bool>true</bool>
+         </property>
+         <property name="checked">
+          <bool>false</bool>
+         </property>
+         <layout class="QVBoxLayout" name="optionalGroupLayout">
+          <item>
+           <widget class="QRadioButton" name="optionFast">
+            <property name="text">
+             <string>Fast</string>
+            </property>
+            <property name="checked">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QRadioButton" name="optionAccurate">
+            <property name="text">
+             <string>Accurate</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="16" column="0" colspan="2">
+        <widget class="QCommandLinkButton" name="commandLink">
+         <property name="text">
+          <string>Open the project</string>
+         </property>
+         <property name="description">
+          <string>Loads QtDemoApp and restores the session</string>
+         </property>
+        </widget>
+       </item>
+       <item row="17" column="0" colspan="2">
+        <widget class="QTabWidget" name="previewTabs">
+         <property name="currentIndex">
+          <number>0</number>
+         </property>
+         <widget class="QWidget" name="previewTab1">
+          <attribute name="title">
+           <string>Tab 1</string>
+          </attribute>
+          <layout class="QVBoxLayout" name="previewTab1Layout">
+           <item>
+            <widget class="QLabel" name="previewTab1Label">
+             <property name="text">
+              <string>Word wrap in a label: a longer sentence that has to break across more than one line to show how the text sits inside a page.</string>
+             </property>
+             <property name="wordWrap">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="previewTab2">
+          <attribute name="title">
+           <string>Tab 2</string>
+          </attribute>
+         </widget>
+         <widget class="QWidget" name="previewTab3">
+          <attribute name="title">
+           <string>Tab 3</string>
+          </attribute>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources>
+  <include location="../icons.qrc"/>
+ </resources>
+ <connections/>
+</ui>

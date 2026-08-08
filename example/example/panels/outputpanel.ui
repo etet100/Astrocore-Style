@@ -1,0 +1,504 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>OutputPanel</class>
+ <widget class="QWidget" name="OutputPanel">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>900</width>
+    <height>220</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Output</string>
+  </property>
+  <layout class="QVBoxLayout" name="rootLayout">
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <item>
+    <widget class="QSplitter" name="outputSplitter">
+     <property name="orientation">
+      <enum>Qt::Horizontal</enum>
+     </property>
+     <widget class="QTabWidget" name="outputTabs">
+      <property name="currentIndex">
+       <number>2</number>
+      </property>
+      <widget class="QWidget" name="tabIssues">
+       <attribute name="title">
+        <string>Issues</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="issuesLayout">
+        <property name="spacing">
+         <number>0</number>
+        </property>
+        <property name="leftMargin">
+         <number>0</number>
+        </property>
+        <property name="topMargin">
+         <number>0</number>
+        </property>
+        <property name="rightMargin">
+         <number>0</number>
+        </property>
+        <property name="bottomMargin">
+         <number>0</number>
+        </property>
+        <item>
+         <widget class="QTreeWidget" name="issueTree">
+          <property name="rootIsDecorated">
+           <bool>false</bool>
+          </property>
+          <property name="alternatingRowColors">
+           <bool>true</bool>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::NoFrame</enum>
+          </property>
+          <attribute name="headerDefaultSectionSize">
+           <number>320</number>
+          </attribute>
+          <column>
+           <property name="text">
+            <string>Description</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>File</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Line</string>
+           </property>
+          </column>
+          <item>
+           <property name="text">
+            <string>unused variable 'index'</string>
+           </property>
+           <property name="icon">
+            <iconset resource="../icons.qrc">
+             <normaloff>:/icons/alert-triangle.svg</normaloff>:/icons/alert-triangle.svg</iconset>
+           </property>
+           <property name="text">
+            <string notr="true">model.cpp</string>
+           </property>
+           <property name="text">
+            <string notr="true">64</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>'QDialog' has no member named 'setup'</string>
+           </property>
+           <property name="icon">
+            <iconset resource="../icons.qrc">
+             <normaloff>:/icons/alert-circle.svg</normaloff>:/icons/alert-circle.svg</iconset>
+           </property>
+           <property name="text">
+            <string notr="true">dialog.cpp</string>
+           </property>
+           <property name="text">
+            <string notr="true">18</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>comparison of integer expressions of different signedness</string>
+           </property>
+           <property name="icon">
+            <iconset resource="../icons.qrc">
+             <normaloff>:/icons/alert-triangle.svg</normaloff>:/icons/alert-triangle.svg</iconset>
+           </property>
+           <property name="text">
+            <string notr="true">model.cpp</string>
+           </property>
+           <property name="text">
+            <string notr="true">112</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>deprecated: use QTextEdit::setMarkdown() instead</string>
+           </property>
+           <property name="icon">
+            <iconset resource="../icons.qrc">
+             <normaloff>:/icons/alert-triangle.svg</normaloff>:/icons/alert-triangle.svg</iconset>
+           </property>
+           <property name="text">
+            <string notr="true">mainwindow.cpp</string>
+           </property>
+           <property name="text">
+            <string notr="true">201</string>
+           </property>
+          </item>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="tabSearch">
+       <attribute name="title">
+        <string>Search Results</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="searchLayout">
+        <property name="spacing">
+         <number>4</number>
+        </property>
+        <property name="leftMargin">
+         <number>4</number>
+        </property>
+        <property name="topMargin">
+         <number>4</number>
+        </property>
+        <property name="rightMargin">
+         <number>4</number>
+        </property>
+        <property name="bottomMargin">
+         <number>4</number>
+        </property>
+        <item>
+         <layout class="QHBoxLayout" name="searchBarLayout">
+          <item>
+           <widget class="QLineEdit" name="searchEdit">
+            <property name="text">
+             <string notr="true">setupUi</string>
+            </property>
+            <property name="clearButtonEnabled">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QCheckBox" name="searchCase">
+            <property name="text">
+             <string>Case sensitive</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QCheckBox" name="searchRegex">
+            <property name="text">
+             <string>Regular expression</string>
+            </property>
+            <property name="checked">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="searchButton">
+            <property name="text">
+             <string>Search</string>
+            </property>
+            <property name="default">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QTreeWidget" name="searchTree">
+          <property name="alternatingRowColors">
+           <bool>true</bool>
+          </property>
+          <attribute name="headerDefaultSectionSize">
+           <number>240</number>
+          </attribute>
+          <column>
+           <property name="text">
+            <string>File</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Match</string>
+           </property>
+          </column>
+          <item>
+           <property name="text">
+            <string notr="true">src/mainwindow.cpp</string>
+           </property>
+           <property name="icon">
+            <iconset resource="../icons.qrc">
+             <normaloff>:/icons/file-code.svg</normaloff>:/icons/file-code.svg</iconset>
+           </property>
+           <item>
+            <property name="text">
+             <string notr="true">36</string>
+            </property>
+            <property name="text">
+             <string notr="true">ui-&gt;setupUi(this);</string>
+            </property>
+           </item>
+          </item>
+          <item>
+           <property name="text">
+            <string notr="true">src/dialog.cpp</string>
+           </property>
+           <property name="icon">
+            <iconset resource="../icons.qrc">
+             <normaloff>:/icons/file-code.svg</normaloff>:/icons/file-code.svg</iconset>
+           </property>
+           <item>
+            <property name="text">
+             <string notr="true">12</string>
+            </property>
+            <property name="text">
+             <string notr="true">ui-&gt;setupUi(this);</string>
+            </property>
+           </item>
+           <item>
+            <property name="text">
+             <string notr="true">44</string>
+            </property>
+            <property name="text">
+             <string notr="true">// setupUi() already connected the buttons</string>
+            </property>
+           </item>
+          </item>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="tabAppOutput">
+       <attribute name="title">
+        <string>Application Output</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="appOutputLayout">
+        <property name="spacing">
+         <number>0</number>
+        </property>
+        <property name="leftMargin">
+         <number>0</number>
+        </property>
+        <property name="topMargin">
+         <number>0</number>
+        </property>
+        <property name="rightMargin">
+         <number>0</number>
+        </property>
+        <property name="bottomMargin">
+         <number>0</number>
+        </property>
+        <item>
+         <widget class="QTextEdit" name="appOutputView">
+          <property name="readOnly">
+           <bool>true</bool>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::NoFrame</enum>
+          </property>
+          <property name="lineWrapMode">
+           <enum>QTextEdit::NoWrap</enum>
+          </property>
+          <property name="html">
+           <string notr="true">&lt;pre style="font-family:'Consolas','Cascadia Mono','Courier New',monospace; font-size:9pt; margin:0;"&gt;&lt;span style="color:#8a8f98;"&gt;10:15:42: &lt;/span&gt;Starting /home/user/QtDemoApp/build/QtDemoApp...
+&lt;span style="color:#8a8f98;"&gt;10:15:42: &lt;/span&gt;Application started.
+&lt;span style="color:#8a8f98;"&gt;10:15:43: &lt;/span&gt;Data loaded successfully.
+&lt;span style="color:#8a8f98;"&gt;10:15:43: &lt;/span&gt;Ready.
+&lt;span style="color:#8a8f98;"&gt;10:15:47: &lt;/span&gt;Height map applied to 1 248 segments.
+&lt;span style="color:#8a8f98;"&gt;10:15:50: &lt;/span&gt;&lt;span style="color:#3d87c9;"&gt;Cell clicked: 2 1&lt;/span&gt;&lt;/pre&gt;</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="tabCompile">
+       <attribute name="title">
+        <string>Compile Output</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="compileLayout">
+        <property name="spacing">
+         <number>0</number>
+        </property>
+        <property name="leftMargin">
+         <number>0</number>
+        </property>
+        <property name="topMargin">
+         <number>0</number>
+        </property>
+        <property name="rightMargin">
+         <number>0</number>
+        </property>
+        <property name="bottomMargin">
+         <number>0</number>
+        </property>
+        <item>
+         <widget class="QPlainTextEdit" name="compileView">
+          <property name="font">
+           <font>
+            <family>Consolas</family>
+           </font>
+          </property>
+          <property name="readOnly">
+           <bool>true</bool>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::NoFrame</enum>
+          </property>
+          <property name="lineWrapMode">
+           <enum>QPlainTextEdit::NoWrap</enum>
+          </property>
+          <property name="plainText">
+           <string notr="true">[  4%] Automatic MOC and UIC for target QtDemoApp
+[ 12%] Building CXX object CMakeFiles/QtDemoApp.dir/src/main.cpp.o
+[ 25%] Building CXX object CMakeFiles/QtDemoApp.dir/src/mainwindow.cpp.o
+[ 37%] Building CXX object CMakeFiles/QtDemoApp.dir/src/model.cpp.o
+[ 50%] Building CXX object CMakeFiles/QtDemoApp.dir/QtDemoApp_autogen/mocs_compilation.cpp.o
+[ 75%] Linking CXX executable QtDemoApp
+[100%] Built target QtDemoApp
+
+Elapsed time: 00:07.</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="tabConsole">
+       <attribute name="title">
+        <string>QML Debugger Console</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="consoleLayout">
+        <property name="spacing">
+         <number>0</number>
+        </property>
+        <property name="leftMargin">
+         <number>0</number>
+        </property>
+        <property name="topMargin">
+         <number>0</number>
+        </property>
+        <property name="rightMargin">
+         <number>0</number>
+        </property>
+        <property name="bottomMargin">
+         <number>0</number>
+        </property>
+        <item>
+         <widget class="QPlainTextEdit" name="consoleView">
+          <property name="font">
+           <font>
+            <family>Consolas</family>
+           </font>
+          </property>
+          <property name="readOnly">
+           <bool>true</bool>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::NoFrame</enum>
+          </property>
+          <property name="plainText">
+           <string notr="true">Debugging starts
+QML Debugger: Connecting to socket at /tmp/QtDemoApp.sock ...
+QML Debugger: Connected.
+&gt; root.width
+1280
+&gt; root.children.length
+4</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="consolePrompt">
+          <property name="font">
+           <font>
+            <family>Consolas</family>
+           </font>
+          </property>
+          <property name="placeholderText">
+           <string notr="true">&gt; type an expression</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="tabMessages">
+       <attribute name="title">
+        <string>General Messages</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="messagesLayout">
+        <property name="spacing">
+         <number>0</number>
+        </property>
+        <property name="leftMargin">
+         <number>0</number>
+        </property>
+        <property name="topMargin">
+         <number>0</number>
+        </property>
+        <property name="rightMargin">
+         <number>0</number>
+        </property>
+        <property name="bottomMargin">
+         <number>0</number>
+        </property>
+        <item>
+         <widget class="QPlainTextEdit" name="messagesView">
+          <property name="readOnly">
+           <bool>true</bool>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::NoFrame</enum>
+          </property>
+          <property name="plainText">
+           <string notr="true">Kit "Desktop Qt 6.8.1 MinGW 64-bit" is up to date.
+Indexing 5 files ...
+Indexing finished in 1.2 s.
+Project QtDemoApp loaded.</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+     <widget class="QGroupBox" name="terminalGroup">
+      <property name="title">
+       <string>Terminal</string>
+      </property>
+      <layout class="QVBoxLayout" name="terminalLayout">
+       <item>
+        <widget class="QPlainTextEdit" name="terminalView">
+         <property name="font">
+          <font>
+           <family>Consolas</family>
+          </font>
+         </property>
+         <property name="lineWrapMode">
+          <enum>QPlainTextEdit::NoWrap</enum>
+         </property>
+         <property name="plainText">
+          <string notr="true">user@localhost:~/QtDemoApp$ ls -la
+total 56
+drwxr-xr-x  6 user user 4096 May 20 10:10 .
+drwxr-xr-x 12 user user 4096 May 20 10:05 ..
+-rw-r--r--  1 user user  123 May 20 10:10 CMakeLists.txt
+drwxr-xr-x  3 user user 4096 May 20 10:10 src
+drwxr-xr-x  2 user user 4096 May 20 10:10 ui
+user@localhost:~/QtDemoApp$ </string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources>
+  <include location="../icons.qrc"/>
+ </resources>
+ <connections/>
+</ui>

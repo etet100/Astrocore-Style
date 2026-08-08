@@ -1,0 +1,1043 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>DataPanel</class>
+ <widget class="QWidget" name="DataPanel">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>560</width>
+    <height>280</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Data</string>
+  </property>
+  <layout class="QVBoxLayout" name="rootLayout">
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <item>
+    <widget class="QTabWidget" name="viewTabs">
+     <property name="currentIndex">
+      <number>0</number>
+     </property>
+     <widget class="QWidget" name="tabTable">
+      <attribute name="icon">
+       <iconset resource="../icons.qrc">
+        <normaloff>:/icons/table.svg</normaloff>:/icons/table.svg</iconset>
+      </attribute>
+      <attribute name="title">
+       <string>Data Table</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="tableLayout">
+       <property name="spacing">
+        <number>4</number>
+       </property>
+       <property name="leftMargin">
+        <number>4</number>
+       </property>
+       <property name="topMargin">
+        <number>4</number>
+       </property>
+       <property name="rightMargin">
+        <number>4</number>
+       </property>
+       <property name="bottomMargin">
+        <number>4</number>
+       </property>
+       <item>
+        <widget class="QTableWidget" name="fileTable">
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+         <property name="selectionBehavior">
+          <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+         </property>
+         <property name="showGrid">
+          <bool>false</bool>
+         </property>
+         <property name="sortingEnabled">
+          <bool>true</bool>
+         </property>
+         <attribute name="horizontalHeaderShowSortIndicator" stdset="0">
+          <bool>true</bool>
+         </attribute>
+         <attribute name="horizontalHeaderStretchLastSection">
+          <bool>true</bool>
+         </attribute>
+         <attribute name="verticalHeaderVisible">
+          <bool>false</bool>
+         </attribute>
+         <row/>
+         <row/>
+         <row/>
+         <row/>
+         <row/>
+         <row/>
+         <row/>
+         <row/>
+         <column>
+          <property name="text">
+           <string>ID</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Name</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Type</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Size</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Modified</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Active</string>
+          </property>
+         </column>
+         <item row="0" column="0">
+          <property name="text">
+           <string notr="true">1</string>
+          </property>
+         </item>
+         <item row="0" column="1">
+          <property name="text">
+           <string notr="true">main.cpp</string>
+          </property>
+          <property name="icon">
+           <iconset resource="../icons.qrc">
+            <normaloff>:/icons/file-code.svg</normaloff>:/icons/file-code.svg</iconset>
+          </property>
+         </item>
+         <item row="0" column="2">
+          <property name="text">
+           <string>C++ Source</string>
+          </property>
+         </item>
+         <item row="0" column="3">
+          <property name="text">
+           <string notr="true">2.3 KB</string>
+          </property>
+          <property name="textAlignment">
+           <set>AlignTrailing|AlignVCenter</set>
+          </property>
+         </item>
+         <item row="0" column="4">
+          <property name="text">
+           <string notr="true">2024-05-20 10:15</string>
+          </property>
+         </item>
+         <item row="0" column="5">
+          <property name="checkState">
+           <enum>Checked</enum>
+          </property>
+         </item>
+         <item row="1" column="0">
+          <property name="text">
+           <string notr="true">2</string>
+          </property>
+         </item>
+         <item row="1" column="1">
+          <property name="text">
+           <string notr="true">mainwindow.cpp</string>
+          </property>
+          <property name="icon">
+           <iconset resource="../icons.qrc">
+            <normaloff>:/icons/file-code.svg</normaloff>:/icons/file-code.svg</iconset>
+          </property>
+         </item>
+         <item row="1" column="2">
+          <property name="text">
+           <string>C++ Source</string>
+          </property>
+         </item>
+         <item row="1" column="3">
+          <property name="text">
+           <string notr="true">5.8 KB</string>
+          </property>
+          <property name="textAlignment">
+           <set>AlignTrailing|AlignVCenter</set>
+          </property>
+         </item>
+         <item row="1" column="4">
+          <property name="text">
+           <string notr="true">2024-05-20 10:16</string>
+          </property>
+         </item>
+         <item row="1" column="5">
+          <property name="checkState">
+           <enum>Checked</enum>
+          </property>
+         </item>
+         <item row="2" column="0">
+          <property name="text">
+           <string notr="true">3</string>
+          </property>
+         </item>
+         <item row="2" column="1">
+          <property name="text">
+           <string notr="true">model.cpp</string>
+          </property>
+          <property name="icon">
+           <iconset resource="../icons.qrc">
+            <normaloff>:/icons/file-code.svg</normaloff>:/icons/file-code.svg</iconset>
+          </property>
+         </item>
+         <item row="2" column="2">
+          <property name="text">
+           <string>C++ Source</string>
+          </property>
+         </item>
+         <item row="2" column="3">
+          <property name="text">
+           <string notr="true">3.1 KB</string>
+          </property>
+          <property name="textAlignment">
+           <set>AlignTrailing|AlignVCenter</set>
+          </property>
+         </item>
+         <item row="2" column="4">
+          <property name="text">
+           <string notr="true">2024-05-19 18:42</string>
+          </property>
+         </item>
+         <item row="2" column="5">
+          <property name="checkState">
+           <enum>Checked</enum>
+          </property>
+         </item>
+         <item row="3" column="0">
+          <property name="text">
+           <string notr="true">4</string>
+          </property>
+         </item>
+         <item row="3" column="1">
+          <property name="text">
+           <string notr="true">resources.qrc</string>
+          </property>
+          <property name="icon">
+           <iconset resource="../icons.qrc">
+            <normaloff>:/icons/layers.svg</normaloff>:/icons/layers.svg</iconset>
+          </property>
+         </item>
+         <item row="3" column="2">
+          <property name="text">
+           <string>Qt Resource</string>
+          </property>
+         </item>
+         <item row="3" column="3">
+          <property name="text">
+           <string notr="true">1.2 KB</string>
+          </property>
+          <property name="textAlignment">
+           <set>AlignTrailing|AlignVCenter</set>
+          </property>
+         </item>
+         <item row="3" column="4">
+          <property name="text">
+           <string notr="true">2024-05-18 09:33</string>
+          </property>
+         </item>
+         <item row="3" column="5">
+          <property name="checkState">
+           <enum>Unchecked</enum>
+          </property>
+         </item>
+         <item row="4" column="0">
+          <property name="text">
+           <string notr="true">5</string>
+          </property>
+         </item>
+         <item row="4" column="1">
+          <property name="text">
+           <string notr="true">README.md</string>
+          </property>
+          <property name="icon">
+           <iconset resource="../icons.qrc">
+            <normaloff>:/icons/file-text.svg</normaloff>:/icons/file-text.svg</iconset>
+          </property>
+         </item>
+         <item row="4" column="2">
+          <property name="text">
+           <string>Markdown</string>
+          </property>
+         </item>
+         <item row="4" column="3">
+          <property name="text">
+           <string notr="true">4.0 KB</string>
+          </property>
+          <property name="textAlignment">
+           <set>AlignTrailing|AlignVCenter</set>
+          </property>
+         </item>
+         <item row="4" column="4">
+          <property name="text">
+           <string notr="true">2024-05-17 21:11</string>
+          </property>
+         </item>
+         <item row="4" column="5">
+          <property name="checkState">
+           <enum>Checked</enum>
+          </property>
+         </item>
+         <item row="5" column="0">
+          <property name="text">
+           <string notr="true">6</string>
+          </property>
+         </item>
+         <item row="5" column="1">
+          <property name="text">
+           <string notr="true">dialog.ui</string>
+          </property>
+          <property name="icon">
+           <iconset resource="../icons.qrc">
+            <normaloff>:/icons/pencil.svg</normaloff>:/icons/pencil.svg</iconset>
+          </property>
+         </item>
+         <item row="5" column="2">
+          <property name="text">
+           <string>Designer Form</string>
+          </property>
+         </item>
+         <item row="5" column="3">
+          <property name="text">
+           <string notr="true">6.4 KB</string>
+          </property>
+          <property name="textAlignment">
+           <set>AlignTrailing|AlignVCenter</set>
+          </property>
+         </item>
+         <item row="5" column="4">
+          <property name="text">
+           <string notr="true">2024-05-16 14:02</string>
+          </property>
+         </item>
+         <item row="5" column="5">
+          <property name="checkState">
+           <enum>PartiallyChecked</enum>
+          </property>
+         </item>
+         <item row="6" column="0">
+          <property name="text">
+           <string notr="true">7</string>
+          </property>
+         </item>
+         <item row="6" column="1">
+          <property name="text">
+           <string notr="true">CMakeLists.txt</string>
+          </property>
+          <property name="icon">
+           <iconset resource="../icons.qrc">
+            <normaloff>:/icons/file-text.svg</normaloff>:/icons/file-text.svg</iconset>
+          </property>
+         </item>
+         <item row="6" column="2">
+          <property name="text">
+           <string>CMake Project</string>
+          </property>
+         </item>
+         <item row="6" column="3">
+          <property name="text">
+           <string notr="true">0.9 KB</string>
+          </property>
+          <property name="textAlignment">
+           <set>AlignTrailing|AlignVCenter</set>
+          </property>
+         </item>
+         <item row="6" column="4">
+          <property name="text">
+           <string notr="true">2024-05-15 08:20</string>
+          </property>
+         </item>
+         <item row="6" column="5">
+          <property name="checkState">
+           <enum>Unchecked</enum>
+          </property>
+         </item>
+         <item row="7" column="0">
+          <property name="text">
+           <string notr="true">8</string>
+          </property>
+         </item>
+         <item row="7" column="1">
+          <property name="text">
+           <string notr="true">tst_model.cpp</string>
+          </property>
+          <property name="icon">
+           <iconset resource="../icons.qrc">
+            <normaloff>:/icons/file-code.svg</normaloff>:/icons/file-code.svg</iconset>
+          </property>
+         </item>
+         <item row="7" column="2">
+          <property name="text">
+           <string>C++ Source</string>
+          </property>
+         </item>
+         <item row="7" column="3">
+          <property name="text">
+           <string notr="true">2.7 KB</string>
+          </property>
+          <property name="textAlignment">
+           <set>AlignTrailing|AlignVCenter</set>
+          </property>
+         </item>
+         <item row="7" column="4">
+          <property name="text">
+           <string notr="true">2024-05-14 16:45</string>
+          </property>
+         </item>
+         <item row="7" column="5">
+          <property name="checkState">
+           <enum>Checked</enum>
+          </property>
+         </item>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="tabTree">
+      <attribute name="icon">
+       <iconset resource="../icons.qrc">
+        <normaloff>:/icons/layers.svg</normaloff>:/icons/layers.svg</iconset>
+      </attribute>
+      <attribute name="title">
+       <string>Tree View</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="treeLayout">
+       <property name="spacing">
+        <number>4</number>
+       </property>
+       <property name="leftMargin">
+        <number>4</number>
+       </property>
+       <property name="topMargin">
+        <number>4</number>
+       </property>
+       <property name="rightMargin">
+        <number>4</number>
+       </property>
+       <property name="bottomMargin">
+        <number>4</number>
+       </property>
+       <item>
+        <widget class="QTreeWidget" name="settingsTree">
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+         <property name="animated">
+          <bool>true</bool>
+         </property>
+         <attribute name="headerDefaultSectionSize">
+          <number>180</number>
+         </attribute>
+         <column>
+          <property name="text">
+           <string>Setting</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Value</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>Scope</string>
+          </property>
+         </column>
+         <item>
+          <property name="text">
+           <string>Machine</string>
+          </property>
+          <property name="icon">
+           <iconset resource="../icons.qrc">
+            <normaloff>:/icons/settings.svg</normaloff>:/icons/settings.svg</iconset>
+          </property>
+          <item>
+           <property name="text">
+            <string>Work area X</string>
+           </property>
+           <property name="checkState">
+            <enum>Checked</enum>
+           </property>
+           <property name="text">
+            <string notr="true">300.0 mm</string>
+           </property>
+           <property name="text">
+            <string>Global</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>Work area Y</string>
+           </property>
+           <property name="checkState">
+            <enum>Checked</enum>
+           </property>
+           <property name="text">
+            <string notr="true">400.0 mm</string>
+           </property>
+           <property name="text">
+            <string>Global</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>Spindle</string>
+           </property>
+           <property name="checkState">
+            <enum>Unchecked</enum>
+           </property>
+           <property name="text">
+            <string notr="true">24000 rpm</string>
+           </property>
+           <property name="text">
+            <string>Profile</string>
+           </property>
+          </item>
+         </item>
+         <item>
+          <property name="text">
+           <string>Connection</string>
+          </property>
+          <property name="icon">
+           <iconset resource="../icons.qrc">
+            <normaloff>:/icons/git-branch.svg</normaloff>:/icons/git-branch.svg</iconset>
+          </property>
+          <item>
+           <property name="text">
+            <string>Port</string>
+           </property>
+           <property name="text">
+            <string notr="true">COM3</string>
+           </property>
+           <property name="text">
+            <string>Session</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>Baud rate</string>
+           </property>
+           <property name="text">
+            <string notr="true">115200</string>
+           </property>
+           <property name="text">
+            <string>Session</string>
+           </property>
+          </item>
+         </item>
+         <item>
+          <property name="text">
+           <string>Appearance</string>
+          </property>
+          <property name="icon">
+           <iconset resource="../icons.qrc">
+            <normaloff>:/icons/panel.svg</normaloff>:/icons/panel.svg</iconset>
+          </property>
+          <item>
+           <property name="text">
+            <string>Colour scheme</string>
+           </property>
+           <property name="text">
+            <string>Follow desktop</string>
+           </property>
+           <property name="text">
+            <string>Global</string>
+           </property>
+          </item>
+          <item>
+           <property name="text">
+            <string>Font size</string>
+           </property>
+           <property name="text">
+            <string notr="true">9 pt</string>
+           </property>
+           <property name="text">
+            <string>Global</string>
+           </property>
+          </item>
+         </item>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="tabList">
+      <attribute name="icon">
+       <iconset resource="../icons.qrc">
+        <normaloff>:/icons/list.svg</normaloff>:/icons/list.svg</iconset>
+      </attribute>
+      <attribute name="title">
+       <string>List View</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="listLayout">
+       <property name="spacing">
+        <number>4</number>
+       </property>
+       <property name="leftMargin">
+        <number>4</number>
+       </property>
+       <property name="topMargin">
+        <number>4</number>
+       </property>
+       <property name="rightMargin">
+        <number>4</number>
+       </property>
+       <property name="bottomMargin">
+        <number>4</number>
+       </property>
+       <item>
+        <widget class="QListWidget" name="taskList">
+         <property name="alternatingRowColors">
+          <bool>true</bool>
+         </property>
+         <item>
+          <property name="text">
+           <string>Parse the tool path</string>
+          </property>
+          <property name="checkState">
+           <enum>Checked</enum>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Apply the height map</string>
+          </property>
+          <property name="checkState">
+           <enum>Checked</enum>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Convert arcs to lines</string>
+          </property>
+          <property name="checkState">
+           <enum>PartiallyChecked</enum>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Send to the controller</string>
+          </property>
+          <property name="checkState">
+           <enum>Unchecked</enum>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Write the run report</string>
+          </property>
+          <property name="checkState">
+           <enum>Unchecked</enum>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string>Archive the job (disabled)</string>
+          </property>
+          <property name="flags">
+           <set>NoItemFlags</set>
+          </property>
+         </item>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="tabIcons">
+      <attribute name="icon">
+       <iconset resource="../icons.qrc">
+        <normaloff>:/icons/panel.svg</normaloff>:/icons/panel.svg</iconset>
+      </attribute>
+      <attribute name="title">
+       <string>Icon View</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="iconLayout">
+       <property name="spacing">
+        <number>4</number>
+       </property>
+       <property name="leftMargin">
+        <number>4</number>
+       </property>
+       <property name="topMargin">
+        <number>4</number>
+       </property>
+       <property name="rightMargin">
+        <number>4</number>
+       </property>
+       <property name="bottomMargin">
+        <number>4</number>
+       </property>
+       <item>
+        <widget class="QListWidget" name="iconView">
+         <property name="selectionMode">
+          <enum>QAbstractItemView::SelectionMode::ExtendedSelection</enum>
+         </property>
+         <property name="iconSize">
+          <size>
+           <width>32</width>
+           <height>32</height>
+          </size>
+         </property>
+         <property name="movement">
+          <enum>QListView::Movement::Static</enum>
+         </property>
+         <property name="resizeMode">
+          <enum>QListView::ResizeMode::Adjust</enum>
+         </property>
+         <property name="spacing">
+          <number>8</number>
+         </property>
+         <property name="viewMode">
+          <enum>QListView::ViewMode::IconMode</enum>
+         </property>
+         <item>
+          <property name="text">
+           <string notr="true">main.cpp</string>
+          </property>
+          <property name="textAlignment">
+           <set>AlignHCenter|AlignTop</set>
+          </property>
+          <property name="icon">
+           <iconset resource="../icons.qrc">
+            <normaloff>:/icons/file-code.svg</normaloff>:/icons/file-code.svg</iconset>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">mainwindow.cpp</string>
+          </property>
+          <property name="textAlignment">
+           <set>AlignHCenter|AlignTop</set>
+          </property>
+          <property name="icon">
+           <iconset resource="../icons.qrc">
+            <normaloff>:/icons/file-code.svg</normaloff>:/icons/file-code.svg</iconset>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">mainwindow.ui</string>
+          </property>
+          <property name="textAlignment">
+           <set>AlignHCenter|AlignTop</set>
+          </property>
+          <property name="icon">
+           <iconset resource="../icons.qrc">
+            <normaloff>:/icons/pencil.svg</normaloff>:/icons/pencil.svg</iconset>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">resources.qrc</string>
+          </property>
+          <property name="textAlignment">
+           <set>AlignHCenter|AlignTop</set>
+          </property>
+          <property name="icon">
+           <iconset resource="../icons.qrc">
+            <normaloff>:/icons/layers.svg</normaloff>:/icons/layers.svg</iconset>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">README.md</string>
+          </property>
+          <property name="textAlignment">
+           <set>AlignHCenter|AlignTop</set>
+          </property>
+          <property name="icon">
+           <iconset resource="../icons.qrc">
+            <normaloff>:/icons/file-text.svg</normaloff>:/icons/file-text.svg</iconset>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">tests</string>
+          </property>
+          <property name="textAlignment">
+           <set>AlignHCenter|AlignTop</set>
+          </property>
+          <property name="icon">
+           <iconset resource="../icons.qrc">
+            <normaloff>:/icons/folder.svg</normaloff>:/icons/folder.svg</iconset>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">build</string>
+          </property>
+          <property name="textAlignment">
+           <set>AlignHCenter|AlignTop</set>
+          </property>
+          <property name="icon">
+           <iconset resource="../icons.qrc">
+            <normaloff>:/icons/folder.svg</normaloff>:/icons/folder.svg</iconset>
+          </property>
+         </item>
+         <item>
+          <property name="text">
+           <string notr="true">CMakeLists.txt</string>
+          </property>
+          <property name="textAlignment">
+           <set>AlignHCenter|AlignTop</set>
+          </property>
+          <property name="icon">
+           <iconset resource="../icons.qrc">
+            <normaloff>:/icons/file-text.svg</normaloff>:/icons/file-text.svg</iconset>
+          </property>
+         </item>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="tabCalendar">
+      <attribute name="title">
+       <string>Calendar</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="calendarLayout">
+       <property name="spacing">
+        <number>4</number>
+       </property>
+       <property name="leftMargin">
+        <number>4</number>
+       </property>
+       <property name="topMargin">
+        <number>4</number>
+       </property>
+       <property name="rightMargin">
+        <number>4</number>
+       </property>
+       <property name="bottomMargin">
+        <number>4</number>
+       </property>
+       <item>
+        <widget class="QCalendarWidget" name="calendar">
+         <property name="gridVisible">
+          <bool>true</bool>
+         </property>
+         <property name="verticalHeaderFormat">
+          <enum>QCalendarWidget::VerticalHeaderFormat::ISOWeekNumbers</enum>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="tabToolBox">
+      <attribute name="title">
+       <string>Tool Box</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="toolBoxLayout">
+       <property name="spacing">
+        <number>4</number>
+       </property>
+       <property name="leftMargin">
+        <number>4</number>
+       </property>
+       <property name="topMargin">
+        <number>4</number>
+       </property>
+       <property name="rightMargin">
+        <number>4</number>
+       </property>
+       <property name="bottomMargin">
+        <number>4</number>
+       </property>
+       <item>
+        <widget class="QToolBox" name="toolBox">
+         <property name="currentIndex">
+          <number>0</number>
+         </property>
+         <widget class="QWidget" name="toolPageGeneral">
+          <property name="geometry">
+           <rect>
+            <x>0</x>
+            <y>0</y>
+            <width>548</width>
+            <height>152</height>
+           </rect>
+          </property>
+          <attribute name="label">
+           <string>General</string>
+          </attribute>
+          <layout class="QFormLayout" name="toolPageGeneralLayout">
+           <item row="0" column="0">
+            <widget class="QLabel" name="toolProjectLabel">
+             <property name="text">
+              <string>Project</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="1">
+            <widget class="QLineEdit" name="toolProjectEdit">
+             <property name="text">
+              <string notr="true">QtDemoApp</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QLabel" name="toolKitLabel">
+             <property name="text">
+              <string>Kit</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QComboBox" name="toolKitCombo">
+             <item>
+              <property name="text">
+               <string notr="true">Desktop Qt 6.8.1 MinGW 64-bit</string>
+              </property>
+             </item>
+             <item>
+              <property name="text">
+               <string notr="true">Desktop Qt 6.8.1 MSVC2022 64-bit</string>
+              </property>
+             </item>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="toolPageBuild">
+          <property name="geometry">
+           <rect>
+            <x>0</x>
+            <y>0</y>
+            <width>136</width>
+            <height>99</height>
+           </rect>
+          </property>
+          <attribute name="label">
+           <string>Build Steps</string>
+          </attribute>
+          <layout class="QVBoxLayout" name="toolPageBuildLayout">
+           <item>
+            <widget class="QCheckBox" name="toolStepQmake">
+             <property name="text">
+              <string>Run qmake</string>
+             </property>
+             <property name="checked">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QCheckBox" name="toolStepMake">
+             <property name="text">
+              <string>Run make</string>
+             </property>
+             <property name="checked">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QCheckBox" name="toolStepDeploy">
+             <property name="text">
+              <string>Deploy after build</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <spacer name="toolPageBuildSpacer">
+             <property name="orientation">
+              <enum>Qt::Orientation::Vertical</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>20</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="toolPageRun">
+          <property name="geometry">
+           <rect>
+            <x>0</x>
+            <y>0</y>
+            <width>209</width>
+            <height>99</height>
+           </rect>
+          </property>
+          <attribute name="label">
+           <string>Run Settings</string>
+          </attribute>
+          <layout class="QVBoxLayout" name="toolPageRunLayout">
+           <item>
+            <widget class="QRadioButton" name="toolRunLocal">
+             <property name="text">
+              <string>Run on this computer</string>
+             </property>
+             <property name="checked">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QRadioButton" name="toolRunRemote">
+             <property name="text">
+              <string>Run on a remote device</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QRadioButton" name="toolRunDisabled">
+             <property name="enabled">
+              <bool>false</bool>
+             </property>
+             <property name="text">
+              <string>Run in a container (unavailable)</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <spacer name="toolPageRunSpacer">
+             <property name="orientation">
+              <enum>Qt::Orientation::Vertical</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>20</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources>
+  <include location="../icons.qrc"/>
+ </resources>
+ <connections/>
+</ui>

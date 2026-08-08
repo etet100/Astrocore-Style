@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ProjectsPanel</class>
+ <widget class="QWidget" name="ProjectsPanel">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>260</width>
+    <height>420</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Projects</string>
+  </property>
+  <layout class="QVBoxLayout" name="rootLayout">
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <item>
+    <widget class="QTreeWidget" name="projectTree">
+     <property name="animated">
+      <bool>true</bool>
+     </property>
+     <property name="uniformRowHeights">
+      <bool>true</bool>
+     </property>
+     <attribute name="headerVisible">
+      <bool>false</bool>
+     </attribute>
+     <column>
+      <property name="text">
+       <string notr="true">Name</string>
+      </property>
+     </column>
+     <item>
+      <property name="text">
+       <string>QtDemoApp</string>
+      </property>
+      <property name="icon">
+       <iconset resource="../icons.qrc">
+        <normaloff>:/icons/box.svg</normaloff>:/icons/box.svg</iconset>
+      </property>
+      <item>
+       <property name="text">
+        <string>QtDemoApp.pro</string>
+       </property>
+       <property name="icon">
+        <iconset resource="../icons.qrc">
+         <normaloff>:/icons/file-text.svg</normaloff>:/icons/file-text.svg</iconset>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>src</string>
+       </property>
+       <property name="icon">
+        <iconset resource="../icons.qrc">
+         <normaloff>:/icons/folder.svg</normaloff>:/icons/folder.svg</iconset>
+       </property>
+       <item>
+        <property name="text">
+         <string>main.cpp</string>
+        </property>
+        <property name="icon">
+         <iconset resource="../icons.qrc">
+          <normaloff>:/icons/file-code.svg</normaloff>:/icons/file-code.svg</iconset>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>mainwindow.cpp</string>
+        </property>
+        <property name="icon">
+         <iconset resource="../icons.qrc">
+          <normaloff>:/icons/file-code.svg</normaloff>:/icons/file-code.svg</iconset>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>mainwindow.h</string>
+        </property>
+        <property name="icon">
+         <iconset resource="../icons.qrc">
+          <normaloff>:/icons/file-code.svg</normaloff>:/icons/file-code.svg</iconset>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>model.cpp</string>
+        </property>
+        <property name="icon">
+         <iconset resource="../icons.qrc">
+          <normaloff>:/icons/file-code.svg</normaloff>:/icons/file-code.svg</iconset>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>model.h</string>
+        </property>
+        <property name="icon">
+         <iconset resource="../icons.qrc">
+          <normaloff>:/icons/file-code.svg</normaloff>:/icons/file-code.svg</iconset>
+        </property>
+       </item>
+      </item>
+      <item>
+       <property name="text">
+        <string>ui</string>
+       </property>
+       <property name="icon">
+        <iconset resource="../icons.qrc">
+         <normaloff>:/icons/folder.svg</normaloff>:/icons/folder.svg</iconset>
+       </property>
+       <item>
+        <property name="text">
+         <string>mainwindow.ui</string>
+        </property>
+        <property name="icon">
+         <iconset resource="../icons.qrc">
+          <normaloff>:/icons/pencil.svg</normaloff>:/icons/pencil.svg</iconset>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>dialog.ui</string>
+        </property>
+        <property name="icon">
+         <iconset resource="../icons.qrc">
+          <normaloff>:/icons/pencil.svg</normaloff>:/icons/pencil.svg</iconset>
+        </property>
+       </item>
+      </item>
+      <item>
+       <property name="text">
+        <string>resources.qrc</string>
+       </property>
+       <property name="icon">
+        <iconset resource="../icons.qrc">
+         <normaloff>:/icons/layers.svg</normaloff>:/icons/layers.svg</iconset>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>tests</string>
+       </property>
+       <property name="icon">
+        <iconset resource="../icons.qrc">
+         <normaloff>:/icons/folder.svg</normaloff>:/icons/folder.svg</iconset>
+       </property>
+       <item>
+        <property name="text">
+         <string>tst_model.cpp</string>
+        </property>
+        <property name="icon">
+         <iconset resource="../icons.qrc">
+          <normaloff>:/icons/file-code.svg</normaloff>:/icons/file-code.svg</iconset>
+        </property>
+       </item>
+      </item>
+      <item>
+       <property name="text">
+        <string>CMakeLists.txt</string>
+       </property>
+       <property name="icon">
+        <iconset resource="../icons.qrc">
+         <normaloff>:/icons/file-text.svg</normaloff>:/icons/file-text.svg</iconset>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>README.md</string>
+       </property>
+       <property name="icon">
+        <iconset resource="../icons.qrc">
+         <normaloff>:/icons/file-text.svg</normaloff>:/icons/file-text.svg</iconset>
+       </property>
+      </item>
+     </item>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources>
+  <include location="../icons.qrc"/>
+ </resources>
+ <connections/>
+</ui>

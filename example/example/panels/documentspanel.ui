@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>DocumentsPanel</class>
+ <widget class="QWidget" name="DocumentsPanel">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>260</width>
+    <height>180</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Open Documents</string>
+  </property>
+  <layout class="QVBoxLayout" name="rootLayout">
+   <property name="spacing">
+    <number>4</number>
+   </property>
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <item>
+    <widget class="QListWidget" name="documentList">
+     <property name="alternatingRowColors">
+      <bool>true</bool>
+     </property>
+     <item>
+      <property name="text">
+       <string>mainwindow.cpp</string>
+      </property>
+      <property name="icon">
+       <iconset resource="../icons.qrc">
+        <normaloff>:/icons/file-code.svg</normaloff>:/icons/file-code.svg</iconset>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>mainwindow.h</string>
+      </property>
+      <property name="icon">
+       <iconset resource="../icons.qrc">
+        <normaloff>:/icons/file-code.svg</normaloff>:/icons/file-code.svg</iconset>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>model.cpp</string>
+      </property>
+      <property name="icon">
+       <iconset resource="../icons.qrc">
+        <normaloff>:/icons/file-code.svg</normaloff>:/icons/file-code.svg</iconset>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>mainwindow.ui</string>
+      </property>
+      <property name="icon">
+       <iconset resource="../icons.qrc">
+        <normaloff>:/icons/pencil.svg</normaloff>:/icons/pencil.svg</iconset>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>dialog.ui</string>
+      </property>
+      <property name="icon">
+       <iconset resource="../icons.qrc">
+        <normaloff>:/icons/pencil.svg</normaloff>:/icons/pencil.svg</iconset>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>README.md</string>
+      </property>
+      <property name="icon">
+       <iconset resource="../icons.qrc">
+        <normaloff>:/icons/file-text.svg</normaloff>:/icons/file-text.svg</iconset>
+      </property>
+     </item>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources>
+  <include location="../icons.qrc"/>
+ </resources>
+ <connections/>
+</ui>
